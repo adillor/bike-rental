@@ -1,1 +1,1 @@
-MIN_PRICE = 25
+MIN_PRICE = 15
