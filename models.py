@@ -1,5 +1,7 @@
 class Bike:
     def __init__(self, number, station, minutes):
+        if not str(number).strip():
+            raise ValueError("number бос болмауы керек")
         self._number = number
         self._station = station
         self._minutes = minutes
