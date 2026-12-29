@@ -2,6 +2,8 @@ from config import MIN_PRICE
 
 
 class Bike:
+    """Велосипедті жалдау туралы жазба."""
+
     def __init__(self, number, station, minutes):
         if not str(number).strip():
             raise ValueError("number бос болмауы керек")
